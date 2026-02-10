@@ -1,0 +1,7 @@
+class A{ void show(){ System.out.print("A"); } }
+class B extends A{
+    void show(){ System.out.print("B"); }
+    public static void main(String[] args){
+        new B().show();
+    }
+}
